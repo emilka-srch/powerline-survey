@@ -1,0 +1,32 @@
+# build artifacts
+/build/
+/devel/
+/install/
+/logs/
+*.bag
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# recorded video is delivered separately
+*.mp4
+*.mkv
+
+# dev leftovers, not part of the submission
+/diag.sh
+/diag.txt
+/launch.log
+/cam_main.png
+/cex.png
+/screen.png
+/Logo_COEX_2019_white_on_black.png
+/vm_ssh_key.pub
+/Текстовый документ.txt

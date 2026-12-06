@@ -1,0 +1,158 @@
+<?xml version="1.0"?>
+<!--
+  Полный запуск стенда:
+    * Gazebo с миром ЛЭП,
+    * PX4 SITL и модель Clover с двумя камерами,
+    * распознавание ArUco-карты,
+    * нода облёта и веб-интерфейс.
+
+  Запуск:
+    roslaunch powerline_survey survey.launch
+-->
+<launch>
+  <arg name="gui" default="true"/>
+  <arg name="world" default="$(find powerline_gazebo)/worlds/powerline.world"/>
+  <arg name="map" default="$(find powerline_gazebo)/maps/aruco_map.txt"/>
+  <arg name="web_port" default="8080"/>
+  <arg name="autostart" default="true"/>
+  <!-- 0.35 м/с: медленнее — стабильнее детекция маркеров/табличек на
+       Weak-VM (камеры ~6 Гц), провалы детекции короче по времени -->
+  <arg name="speed" default="0.35"/>
+  <arg name="start_delay" default="4.0"/>
+
+  <!-- модели опор, изоляторов и ArUco-поля -->
+  <env name="GAZEBO_MODEL_PATH"
+       value="$(find powerline_gazebo)/models:$(optenv GAZEBO_MODEL_PATH)"/>
+
+  <!-- ======================= Gazebo ======================= -->
+  <include file="$(find gazebo_ros)/launch/empty_world.launch">
+    <arg name="world_name" value="$(arg world)"/>
+    <arg name="gui" value="$(arg gui)"/>
+    <arg name="verbose" value="true"/>
+    <arg name="paused" value="false"/>
+  </include>
+
+  <!-- ======================= PX4 SITL ===================== -->
+  <node name="sitl_0" pkg="px4" type="px4" output="screen" required="true"
+        args="$(find px4)/ROMFS/px4fmu_common -s etc/init.d-posix/rcS -i 0">
+    <env name="PX4_SIM_MODEL" value="clover"/>
+    <env name="PX4_ESTIMATOR" value="ekf2"/>
+  </node>
+
+  <!-- ============ Clover с передней камерой ============== -->
+  <include file="$(find clover_description)/launch/spawn_drone.launch">
+    <arg name="main_camera" value="true"/>
+    <arg name="rangefinder" value="false"/>
+    <arg name="led" value="true"/>
+    <arg name="gps" value="false"/>
+    <!-- rangefinder:=false: штатный дальномер на земле отдаёт max_range=4.0
+         (луч с min=0.03 не достаёт до пола), а EKF2 с EKF2_HGT_MODE=3
+         combines его с vision-позой — innovation height теста (порог 1.5 м)
+         проваливается и arm блокируется («height estimate not stable»).
+         Высота миссии берётся из vision (ArUco), дальномер не нужен. -->
+    <arg name="cmd" value="$(find xacro)/xacro $(find powerline_survey)/urdf/clover_powerline.xacro main_camera:=true front_camera:=true rangefinder:=false led:=true gps:=false"/>
+  </include>
+
+  <!-- =================== Сервисы Clover =================== -->
+  <include file="$(find clover)/launch/clover.launch">
+    <arg name="simulator" value="true"/>
+    <arg name="fcu_conn" value="sitl"/>
+    <arg name="fcu_ip" value="127.0.0.1"/>
+    <arg name="gcs_bridge" value=""/>
+    <arg name="main_camera" value="true"/>
+    <arg name="optical_flow" value="true"/>
+    <arg name="aruco" value="false"/>
+    <!-- Штатный vpe_publisher не поднимаем (aruco-ноды определены ниже сами).
+         Инициализацию EKF2 нулевой позой («force_init») выполняет наш
+         vpe_bridge: пока нет детекции ArUco и свежего local position, он
+         публикует нулевую позу; в воздухе выдаёт реальную ArUco-позу. -->
+    <arg name="force_init" value="false"/>
+    <arg name="web_video_server" value="false"/>
+    <arg name="rosbridge" value="false"/>
+    <arg name="led" value="false"/>
+  </include>
+
+  <!-- ============ ArUco: детектор и карта ================= -->
+  <node name="aruco_detect" pkg="nodelet" type="nodelet"
+        args="load aruco_pose/aruco_detect main_camera_nodelet_manager"
+        output="screen" clear_params="true" respawn="true">
+    <remap from="image_raw" to="main_camera/image_raw"/>
+    <remap from="camera_info" to="main_camera/camera_info"/>
+    <remap from="map_markers" to="aruco_map/map"/>
+    <param name="dictionary" value="2"/> <!-- DICT_4X4_250 -->
+    <param name="estimate_poses" value="true"/>
+    <param name="send_tf" value="true"/>
+    <param name="use_map_markers" value="true"/>
+    <param name="known_vertical" value="map"/>
+    <param name="length" value="0.33"/>
+    <param name="transform_timeout" value="0.1"/>
+    <param name="cornerRefinementMethod" value="2"/>
+    <param name="minMarkerPerimeterRate" value="0.03"/>
+  </node>
+
+  <node name="aruco_map" pkg="nodelet" type="nodelet"
+        args="load aruco_pose/aruco_map main_camera_nodelet_manager"
+        output="screen" clear_params="true" respawn="true">
+    <remap from="image_raw" to="main_camera/image_raw"/>
+    <remap from="camera_info" to="main_camera/camera_info"/>
+    <remap from="markers" to="aruco_detect/markers"/>
+    <param name="map" value="$(arg map)"/>
+    <param name="known_vertical" value="map"/>
+    <param name="image_axis" value="true"/>
+    <!-- Обнаруженная карта — динамический кадр-потомок камеры.  Статический
+         кадр aruco_map публикует vpe_bridge ниже (identity), иначе навигация
+         в aruco_map требует экстраполяции TF в будущее и падает. -->
+    <param name="frame_id" value="aruco_map_detected"/>
+    <param name="markers/frame_id" value="aruco_map"/>
+    <param name="markers/child_frame_id_prefix" value="aruco_"/>
+  </node>
+
+  <!-- VPE из ArUco для PX4/EKF2.
+       В airframe `clover` включены vision position + vision yaw
+       (EKF2_AID_MASK=26) и EKF2_HGT_MODE=3, поэтому высоту и абсолютную
+       позицию даёт именно vision pose.  Узел читает TF на Time(0), а не на
+       штамп кадра (в Gazebo камера опережает mavros на ~0.15 с — штатный
+       vpe_publisher из-за этого не публиковал позу).
+       Заодно он публикует статический identity map -> aruco_map, потому что
+       карта маркеров построена в мировых координатах Gazebo. -->
+  <node name="vpe_bridge" pkg="powerline_survey" type="vpe_bridge.py"
+        output="screen" respawn="true">
+    <param name="map_frame" value="map"/>
+    <param name="detected_frame" value="aruco_map_detected"/>
+    <param name="aruco_frame" value="aruco_map"/>
+    <param name="base_frame" value="base_link"/>
+    <param name="rate" value="30.0"/>
+    <param name="max_age" value="1.2"/>
+    <param name="yaw_only" value="true"/>
+    <param name="publish_offset" value="true"/>
+  </node>
+
+  <!-- Штатная высота EKF2 по vision (EKF2_HGT_MODE=3) + устойчивость
+       офоборд-фейсейфа (COM_OBL_ACT=1 Hold, COM_OF_LOSS_T=3 с).
+       Дальномер в симуляции отдаёт max_range всегда (датчик в collision
+       box), поэтому высота по нему неработоспособна; инициализация EKF
+       на земле — нулевой позой из vpe_bridge (см. scripts/ekf_setup.py). -->
+  <node name="ekf_setup" pkg="powerline_survey" type="ekf_setup.py"
+        output="screen"/>
+
+  <!-- TF передней камеры: оптическая ось +Z смотрит вперёд -->
+  <node pkg="tf2_ros" type="static_transform_publisher" name="front_camera_frame"
+        args="0.060 0 0.030 -1.5707963 0 -1.5707963 base_link front_camera_optical"/>
+
+  <!-- ================== Нода обследования ================= -->
+  <node name="powerline_survey" pkg="powerline_survey" type="survey_node.py"
+        output="screen" required="false">
+    <param name="autostart" value="$(arg autostart)"/>
+    <param name="speed" value="$(arg speed)"/>
+    <param name="start_delay" value="$(arg start_delay)"/>
+    <!-- отладка: кадры фазы осмотра сохраняются в /tmp/insp_debug -->
+    <param name="debug_dir" value="/tmp/insp_debug"/>
+  </node>
+
+  <!-- =================== Веб-интерфейс ==================== -->
+  <node name="powerline_web" pkg="powerline_survey" type="web_server.py"
+        output="screen" required="false">
+    <param name="port" value="$(arg web_port)"/>
+    <param name="map" value="$(arg map)"/>
+  </node>
+</launch>

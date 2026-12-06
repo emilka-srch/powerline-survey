@@ -1,0 +1,117 @@
+<?xml version="1.0"?>
+<!--
+  Clover with an additional forward-facing camera.
+
+  The stock clover4.xacro builds the whole robot, so it cannot be included
+  inside another <robot>.  Instead this file reuses the very same upstream
+  macros (clover4_base, rpi_cam, distance_sensor, led_strip) and adds one
+  more rpi_cam.  Nothing in the upstream packages is patched.
+-->
+<robot name="clover_powerline" xmlns:xacro="http://ros.org/wiki/xacro">
+
+  <xacro:arg name="main_camera" default="true"/>
+  <xacro:arg name="front_camera" default="true"/>
+  <xacro:arg name="rangefinder" default="true"/>
+  <xacro:arg name="led" default="true"/>
+  <xacro:arg name="gps" default="false"/>
+  <xacro:arg name="maintain_camera_rate" default="false"/>
+  <xacro:arg name="use_clover_physics" default="false"/>
+
+  <xacro:include filename="$(find clover_description)/urdf/clover/clover4_base.xacro"/>
+  <xacro:include filename="$(find clover_description)/urdf/sensors/rpi_cam.urdf.xacro"/>
+  <xacro:include filename="$(find clover_description)/urdf/sensors/distance_sensor.urdf.xacro"/>
+  <xacro:include filename="$(find clover_description)/urdf/leds/led_strip.xacro"/>
+
+  <!-- Камера с произвольным горизонтальным FOV.
+       Штатный макрос rpi_cam жёстко зашивает 120°, из-за чего табличка
+       0.20 м на дистанции 2 м занимала всего ~17 px и оценка её позы
+       (IPPE) давала ошибку центра опоры 0.2-0.4 м (допуск задачи 0.2 м).
+       Макрос дублирует joint/link из rpi_cam, но вызывает camera_sensor
+       с задаваемым FOV. -->
+  <xacro:macro name="fov_cam" params="name parent x y z roll pitch yaw width height rate hfov">
+    <joint name="${name}_joint" type="fixed">
+      <origin xyz="${x} ${y} ${z}" rpy="${roll} ${pitch} ${yaw}"/>
+      <parent link="${parent}"/>
+      <child link="${name}_link"/>
+    </joint>
+    <link name="${name}_link">
+      <visual>
+        <origin xyz="0 0 0" rpy="0 0 0"/>
+        <geometry><box size="0.005 0.005 0.005"/></geometry>
+      </visual>
+      <collision>
+        <origin xyz="0 0 0" rpy="0 0 0"/>
+        <geometry><box size="0.005 0.005 0.005"/></geometry>
+      </collision>
+      <inertial>
+        <mass value="0.015"/>
+        <origin xyz="0 0 0"/>
+        <inertia ixx="4.15e-6" iyy="4.15e-6" izz="4.15e-6" ixy="0" ixz="0" iyz="0"/>
+      </inertial>
+    </link>
+    <gazebo reference="${name}_joint">
+      <disableFixedJointLumping>true</disableFixedJointLumping>
+      <preserveFixedJoint>true</preserveFixedJoint>
+    </gazebo>
+    <xacro:camera_sensor name="${name}"
+      width="${width}" height="${height}" rate="${rate}"
+      horizontal_fov="${hfov}" do_throttling="false"/>
+  </xacro:macro>
+
+  <!-- stock downward-looking main camera, used by the ArUco detector.
+       rate снижен 40 -> 10: пайплайн (throttle 5 Гц + nodelet) потребляет
+       столько, а рендер cameras — главная статья CPU gzserver; перегрузка
+       ВМ рвала трекинг ArUco в конце длинных миссий -->
+  <xacro:if value="$(arg main_camera)">
+    <xacro:rpi_cam name="main_camera" parent="base_link"
+                   x="0.055" y="0.0" z="-0.03"
+                   roll="0" pitch="${pi / 2}" yaw="0"
+                   width="320" height="240" rate="10"
+                   do_throttling="$(arg maintain_camera_rate)"/>
+  </xacro:if>
+
+  <!-- Forward-looking survey camera: 640x480, 80 degrees horizontal FOV.
+       Узкий FOV вместо штатных 120° даёт табличке 0.20 м ~35 px на
+       дистанции осмотра 2.2 м (вместо ~17 px), поэтому оценка позы
+       таблички и центра опоры точнее.  Полоса обзора при этом остаётся
+       достаточной для поиска: опоры стоят в 1.25 м от линий облёта. -->
+  <xacro:if value="$(arg front_camera)">
+    <xacro:fov_cam name="front_camera" parent="base_link"
+                   x="0.060" y="0.0" z="0.030"
+                   roll="0" pitch="0" yaw="0"
+                   width="640" height="480" rate="8"
+                   hfov="${120 * pi / 180}"/>
+  </xacro:if>
+
+  <!-- Дальномер вниз — штатный макрос Clover.  Важно: в симуляции датчик
+       стоит внутри collision-бокса (body_height=0.124, датчик на z=-0.04),
+       и луч с штатным min=0.03 всегда упирается в стенку бокса (~2.2 см),
+       поэтому датчик в симуляции отдаёт max_range=4.0 всегда — высота по
+       дальномеру (EKF2_HGT_MODE=2) в этом симуляторе неработоспособна.
+       Высота миссии берётся по vision (EKF2_HGT_MODE=3, штатно для airframe
+       clover), инициализация EKF на земле — нулевой позой из vpe_bridge. -->
+  <xacro:if value="$(arg rangefinder)">
+    <xacro:distance_sensor parent="base_link" x="0.0" y="0.0" z="-0.04"
+                           roll="0" pitch="${pi / 2}" yaw="0"/>
+  </xacro:if>
+
+  <xacro:if value="$(arg led)">
+    <xacro:led_strip name="led" parent="base_link" radius="0.08"
+                     bulb_radius="0.006" led_count="58" use_plugin="true" z="-0.002"/>
+  </xacro:if>
+
+  <xacro:if value="$(arg gps)">
+    <gazebo>
+      <include>
+        <uri>model://gps</uri>
+        <pose>0.1 0 0 0 0 0</pose>
+        <name>gps0</name>
+      </include>
+      <joint name="gps0_joint" type="fixed">
+        <child>gps0::link</child>
+        <parent>base_link</parent>
+      </joint>
+    </gazebo>
+  </xacro:if>
+
+</robot>

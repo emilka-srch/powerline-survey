@@ -1,0 +1,3158 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sdf version="1.6">
+  <model name="aruco_powerline">
+    <static>true</static>
+    <link name="link">
+      <visual name="visual_0">
+        <pose>-7 -7 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_0</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_1">
+        <pose>-6 -7 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_1</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_2">
+        <pose>-5 -7 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_2</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_3">
+        <pose>-4 -7 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_3</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_4">
+        <pose>-3 -7 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_4</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_5">
+        <pose>-2 -7 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_5</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_6">
+        <pose>-1 -7 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_6</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_7">
+        <pose>0 -7 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_7</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_8">
+        <pose>1 -7 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_8</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_9">
+        <pose>2 -7 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_9</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_10">
+        <pose>3 -7 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_10</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_11">
+        <pose>4 -7 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_11</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_12">
+        <pose>5 -7 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_12</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_13">
+        <pose>6 -7 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_13</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_14">
+        <pose>7 -7 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_14</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_15">
+        <pose>-7 -6 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_15</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_16">
+        <pose>-6 -6 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_16</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_17">
+        <pose>-5 -6 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_17</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_18">
+        <pose>-4 -6 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_18</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_19">
+        <pose>-3 -6 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_19</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_20">
+        <pose>-2 -6 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_20</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_21">
+        <pose>-1 -6 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_21</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_22">
+        <pose>0 -6 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_22</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_23">
+        <pose>1 -6 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_23</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_24">
+        <pose>2 -6 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_24</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_25">
+        <pose>3 -6 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_25</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_26">
+        <pose>4 -6 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_26</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_27">
+        <pose>5 -6 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_27</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_28">
+        <pose>6 -6 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_28</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_29">
+        <pose>7 -6 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_29</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_30">
+        <pose>-7 -5 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_30</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_31">
+        <pose>-6 -5 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_31</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_32">
+        <pose>-5 -5 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_32</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_33">
+        <pose>-4 -5 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_33</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_34">
+        <pose>-3 -5 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_34</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_35">
+        <pose>-2 -5 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_35</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_36">
+        <pose>-1 -5 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_36</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_37">
+        <pose>0 -5 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_37</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_38">
+        <pose>1 -5 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_38</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_39">
+        <pose>2 -5 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_39</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_40">
+        <pose>3 -5 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_40</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_41">
+        <pose>4 -5 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_41</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_42">
+        <pose>5 -5 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_42</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_43">
+        <pose>6 -5 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_43</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_44">
+        <pose>7 -5 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_44</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_45">
+        <pose>-7 -4 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_45</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_46">
+        <pose>-6 -4 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_46</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_47">
+        <pose>-5 -4 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_47</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_48">
+        <pose>-4 -4 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_48</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_49">
+        <pose>-3 -4 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_49</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_50">
+        <pose>-2 -4 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_50</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_51">
+        <pose>-1 -4 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_51</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_52">
+        <pose>0 -4 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_52</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_53">
+        <pose>1 -4 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_53</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_54">
+        <pose>2 -4 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_54</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_55">
+        <pose>3 -4 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_55</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_56">
+        <pose>4 -4 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_56</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_57">
+        <pose>5 -4 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_57</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_58">
+        <pose>6 -4 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_58</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_59">
+        <pose>7 -4 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_59</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_60">
+        <pose>-7 -3 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_60</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_61">
+        <pose>-6 -3 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_61</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_62">
+        <pose>-5 -3 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_62</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_63">
+        <pose>-4 -3 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_63</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_64">
+        <pose>-3 -3 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_64</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_65">
+        <pose>-2 -3 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_65</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_66">
+        <pose>-1 -3 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_66</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_67">
+        <pose>0 -3 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_67</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_68">
+        <pose>1 -3 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_68</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_69">
+        <pose>2 -3 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_69</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_70">
+        <pose>3 -3 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_70</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_71">
+        <pose>4 -3 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_71</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_72">
+        <pose>5 -3 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_72</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_73">
+        <pose>6 -3 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_73</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_74">
+        <pose>7 -3 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_74</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_75">
+        <pose>-7 -2 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_75</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_76">
+        <pose>-6 -2 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_76</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_77">
+        <pose>-5 -2 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_77</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_78">
+        <pose>-4 -2 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_78</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_79">
+        <pose>-3 -2 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_79</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_80">
+        <pose>-2 -2 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_80</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_81">
+        <pose>-1 -2 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_81</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_82">
+        <pose>0 -2 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_82</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_83">
+        <pose>1 -2 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_83</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_84">
+        <pose>2 -2 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_84</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_85">
+        <pose>3 -2 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_85</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_86">
+        <pose>4 -2 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_86</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_87">
+        <pose>5 -2 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_87</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_88">
+        <pose>6 -2 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_88</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_89">
+        <pose>7 -2 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_89</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_90">
+        <pose>-7 -1 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_90</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_91">
+        <pose>-6 -1 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_91</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_92">
+        <pose>-5 -1 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_92</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_93">
+        <pose>-4 -1 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_93</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_94">
+        <pose>-3 -1 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_94</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_95">
+        <pose>-2 -1 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_95</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_96">
+        <pose>-1 -1 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_96</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_97">
+        <pose>0 -1 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_97</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_98">
+        <pose>1 -1 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_98</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_99">
+        <pose>2 -1 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_99</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_100">
+        <pose>3 -1 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_100</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_101">
+        <pose>4 -1 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_101</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_102">
+        <pose>5 -1 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_102</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_103">
+        <pose>6 -1 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_103</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_104">
+        <pose>7 -1 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_104</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_105">
+        <pose>-7 0 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_105</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_106">
+        <pose>-6 0 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_106</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_107">
+        <pose>-5 0 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_107</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_108">
+        <pose>-4 0 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_108</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_109">
+        <pose>-3 0 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_109</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_110">
+        <pose>-2 0 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_110</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_111">
+        <pose>-1 0 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_111</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_112">
+        <pose>0 0 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_112</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_113">
+        <pose>1 0 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_113</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_114">
+        <pose>2 0 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_114</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_115">
+        <pose>3 0 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_115</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_116">
+        <pose>4 0 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_116</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_117">
+        <pose>5 0 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_117</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_118">
+        <pose>6 0 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_118</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_119">
+        <pose>7 0 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_119</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_120">
+        <pose>-7 1 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_120</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_121">
+        <pose>-6 1 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_121</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_122">
+        <pose>-5 1 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_122</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_123">
+        <pose>-4 1 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_123</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_124">
+        <pose>-3 1 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_124</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_125">
+        <pose>-2 1 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_125</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_126">
+        <pose>-1 1 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_126</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_127">
+        <pose>0 1 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_127</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_128">
+        <pose>1 1 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_128</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_129">
+        <pose>2 1 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_129</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_130">
+        <pose>3 1 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_130</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_131">
+        <pose>4 1 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_131</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_132">
+        <pose>5 1 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_132</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_133">
+        <pose>6 1 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_133</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_134">
+        <pose>7 1 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_134</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_135">
+        <pose>-7 2 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_135</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_136">
+        <pose>-6 2 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_136</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_137">
+        <pose>-5 2 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_137</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_138">
+        <pose>-4 2 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_138</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_139">
+        <pose>-3 2 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_139</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_140">
+        <pose>-2 2 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_140</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_141">
+        <pose>-1 2 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_141</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_142">
+        <pose>0 2 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_142</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_143">
+        <pose>1 2 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_143</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_144">
+        <pose>2 2 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_144</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_145">
+        <pose>3 2 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_145</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_146">
+        <pose>4 2 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_146</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_147">
+        <pose>5 2 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_147</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_148">
+        <pose>6 2 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_148</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_149">
+        <pose>7 2 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_149</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_150">
+        <pose>-7 3 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_150</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_151">
+        <pose>-6 3 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_151</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_152">
+        <pose>-5 3 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_152</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_153">
+        <pose>-4 3 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_153</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_154">
+        <pose>-3 3 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_154</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_155">
+        <pose>-2 3 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_155</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_156">
+        <pose>-1 3 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_156</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_157">
+        <pose>0 3 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_157</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_158">
+        <pose>1 3 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_158</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_159">
+        <pose>2 3 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_159</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_160">
+        <pose>3 3 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_160</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_161">
+        <pose>4 3 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_161</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_162">
+        <pose>5 3 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_162</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_163">
+        <pose>6 3 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_163</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_164">
+        <pose>7 3 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_164</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_165">
+        <pose>-7 4 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_165</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_166">
+        <pose>-6 4 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_166</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_167">
+        <pose>-5 4 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_167</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_168">
+        <pose>-4 4 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_168</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_169">
+        <pose>-3 4 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_169</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_170">
+        <pose>-2 4 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_170</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_171">
+        <pose>-1 4 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_171</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_172">
+        <pose>0 4 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_172</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_173">
+        <pose>1 4 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_173</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_174">
+        <pose>2 4 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_174</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_175">
+        <pose>3 4 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_175</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_176">
+        <pose>4 4 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_176</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_177">
+        <pose>5 4 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_177</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_178">
+        <pose>6 4 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_178</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_179">
+        <pose>7 4 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_179</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_180">
+        <pose>-7 5 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_180</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_181">
+        <pose>-6 5 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_181</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_182">
+        <pose>-5 5 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_182</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_183">
+        <pose>-4 5 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_183</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_184">
+        <pose>-3 5 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_184</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_185">
+        <pose>-2 5 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_185</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_186">
+        <pose>-1 5 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_186</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_187">
+        <pose>0 5 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_187</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_188">
+        <pose>1 5 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_188</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_189">
+        <pose>2 5 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_189</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_190">
+        <pose>3 5 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_190</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_191">
+        <pose>4 5 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_191</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_192">
+        <pose>5 5 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_192</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_193">
+        <pose>6 5 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_193</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_194">
+        <pose>7 5 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_194</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_195">
+        <pose>-7 6 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_195</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_196">
+        <pose>-6 6 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_196</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_197">
+        <pose>-5 6 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_197</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_198">
+        <pose>-4 6 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_198</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_199">
+        <pose>-3 6 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_199</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_200">
+        <pose>-2 6 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_200</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_201">
+        <pose>-1 6 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_201</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_202">
+        <pose>0 6 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_202</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_203">
+        <pose>1 6 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_203</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_204">
+        <pose>2 6 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_204</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_205">
+        <pose>3 6 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_205</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_206">
+        <pose>4 6 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_206</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_207">
+        <pose>5 6 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_207</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_208">
+        <pose>6 6 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_208</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_209">
+        <pose>7 6 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_209</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_210">
+        <pose>-7 7 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_210</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_211">
+        <pose>-6 7 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_211</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_212">
+        <pose>-5 7 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_212</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_213">
+        <pose>-4 7 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_213</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_214">
+        <pose>-3 7 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_214</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_215">
+        <pose>-2 7 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_215</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_216">
+        <pose>-1 7 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_216</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_217">
+        <pose>0 7 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_217</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_218">
+        <pose>1 7 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_218</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_219">
+        <pose>2 7 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_219</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_220">
+        <pose>3 7 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_220</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_221">
+        <pose>4 7 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_221</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_222">
+        <pose>5 7 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_222</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_223">
+        <pose>6 7 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_223</name>
+          </script>
+        </material>
+      </visual>
+      <visual name="visual_224">
+        <pose>7 7 0.002 0 0 1.570796</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box><size>0.44 0.44 0.003</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_powerline/materials/scripts</uri>
+            <uri>model://aruco_powerline/materials/textures</uri>
+            <name>aruco/marker_224</name>
+          </script>
+        </material>
+      </visual>
+    </link>
+  </model>
+</sdf>

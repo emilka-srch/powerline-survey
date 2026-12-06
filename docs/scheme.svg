@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="360" viewBox="0 0 960 360" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto">
+      <path d="M0,0 L7,3 L0,6 z" fill="#8b98a8"/>
+    </marker>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#101a26"/>
+      <stop offset="1" stop-color="#0b1118"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="360" rx="16" fill="url(#sky)" stroke="#293241"/>
+  <text x="32" y="42" fill="#e6edf3" font-size="19" font-weight="600">Стенд: Gazebo + ROS Noetic + Clover</text>
+
+  <!-- Gazebo -->
+  <rect x="32" y="70" width="270" height="250" rx="12" fill="#141c27" stroke="#2b3a4d"/>
+  <text x="52" y="96" fill="#9ecbff" font-size="13" font-weight="600">Gazebo</text>
+  <!-- grid -->
+  <g stroke="#223041" stroke-width="1">
+    <path d="M60 130 H274 M60 170 H274 M60 210 H274 M60 250 H274 M60 290 H274"/>
+    <path d="M100 118 V302 M150 118 V302 M200 118 V302 M250 118 V302"/>
+  </g>
+  <!-- towers -->
+  <g stroke="#93a3b8" stroke-width="2.2" fill="none">
+    <path d="M112 288 V206 M100 288 L112 206 L124 288"/>
+    <path d="M95 224 H129 M95 240 H129"/>
+    <path d="M207 262 V180 M195 262 L207 180 L219 262"/>
+    <path d="M190 198 H224 M190 214 H224"/>
+  </g>
+  <g fill="#3fb950"><circle cx="95" cy="224" r="3"/><circle cx="129" cy="224" r="3"/><circle cx="95" cy="240" r="3"/><circle cx="129" cy="240" r="3"/></g>
+  <g fill="#f85149"><circle cx="190" cy="198" r="3"/><circle cx="224" cy="198" r="3"/></g>
+  <g fill="#d29922"><circle cx="190" cy="214" r="3"/><circle cx="224" cy="214" r="3"/></g>
+  <!-- wires -->
+  <g stroke="#5b6b7f" stroke-width="1.2" fill="none">
+    <path d="M129 239 Q165 232 190 213"/>
+    <path d="M129 223 Q165 216 190 197"/>
+    <path d="M96 239 Q160 233 190 213"/>
+  </g>
+  <!-- drone -->
+  <g transform="translate(163 152)">
+    <rect x="-15" y="-7" width="30" height="14" rx="5" fill="#58a6ff"/>
+    <path d="M-15,-7 L-23,-13 M15,-7 L23,-13 M-15,7 L-23,13 M15,7 L23,13" stroke="#58a6ff" stroke-width="2"/>
+    <path d="M0,7 L0,26" stroke="#58a6ff" stroke-width="1.5" marker-end="url(#arrow)"/>
+  </g>
+  <text x="150" y="192" fill="#58a6ff" font-size="11">front camera</text>
+  <text x="62" y="315" fill="#6e7f93" font-size="11">ArUco-поле 14×14 м · 225 маркеров</text>
+
+  <!-- ROS -->
+  <rect x="344" y="70" width="270" height="250" rx="12" fill="#141c27" stroke="#2b3a4d"/>
+  <text x="364" y="96" fill="#9ecbff" font-size="13" font-weight="600">ROS-ноды</text>
+  <g fill="#1c2634" stroke="#33465c">
+    <rect x="364" y="112" width="230" height="40" rx="8"/>
+    <rect x="364" y="164" width="230" height="40" rx="8"/>
+    <rect x="364" y="216" width="230" height="40" rx="8"/>
+    <rect x="364" y="268" width="230" height="40" rx="8"/>
+  </g>
+  <g fill="#d5e2f0" font-size="12">
+    <text x="378" y="137">aruco_detect + aruco_map</text>
+    <text x="378" y="189">powerline_survey</text>
+    <text x="378" y="241">vision: табличка + HSV</text>
+    <text x="378" y="293">powerline_web · :8080</text>
+  </g>
+  <g stroke="#8b98a8" stroke-width="1.5" fill="none" marker-end="url(#arrow)">
+    <path d="M302 200 H362"/>
+    <path d="M594 240 H640"/>
+  </g>
+  <text x="304" y="192" fill="#8b98a8" font-size="11">/insulators</text>
+
+  <!-- Web -->
+  <rect x="642" y="70" width="286" height="250" rx="12" fill="#141c27" stroke="#2b3a4d"/>
+  <text x="662" y="96" fill="#9ecbff" font-size="13" font-weight="600">Веб-интерфейс</text>
+  <rect x="662" y="112" width="246" height="120" rx="8" fill="#0a0f16" stroke="#233041"/>
+  <g stroke="#2a3a4d" stroke-width="1">
+    <path d="M674 130 H896 M674 152 H896 M674 174 H896 M674 196 H896"/>
+  </g>
+  <g fill="#93a3b8">
+    <circle cx="720" cy="163" r="3"/><circle cx="790" cy="141" r="3"/><circle cx="850" cy="186" r="3"/>
+  </g>
+  <g transform="translate(790 141)">
+    <path d="M0,-8 L5,6 L0,3 L-5,6 z" fill="#58a6ff"/>
+  </g>
+  <text x="674" y="253" fill="#8b98a8" font-size="11.5">карта ArUco, опоры, изоляторы</text>
+  <text x="674" y="272" fill="#8b98a8" font-size="11.5">команды: старт · пауза · посадка · KILL</text>
+  <text x="674" y="300" fill="#6e7f93" font-size="11">localhost:8080</text>
+</svg>

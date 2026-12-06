@@ -1,0 +1,32 @@
+<?xml version="1.0"?>
+<package format="2">
+  <name>powerline_survey</name>
+  <version>1.0.0</version>
+  <description>
+    Автономный облёт ЛЭП: поиск опор по синей табличке, распознавание
+    изоляторов, публикация результатов в /insulators и веб-интерфейс.
+  </description>
+
+  <maintainer email="team@example.com">Powerline Survey Team</maintainer>
+  <license>MIT</license>
+
+  <buildtool_depend>catkin</buildtool_depend>
+
+  <exec_depend>rospy</exec_depend>
+  <exec_depend>std_msgs</exec_depend>
+  <exec_depend>std_srvs</exec_depend>
+  <exec_depend>sensor_msgs</exec_depend>
+  <exec_depend>geometry_msgs</exec_depend>
+  <exec_depend>visualization_msgs</exec_depend>
+  <exec_depend>cv_bridge</exec_depend>
+  <exec_depend>tf2_ros</exec_depend>
+  <exec_depend>python3-opencv</exec_depend>
+  <exec_depend>python3-numpy</exec_depend>
+  <exec_depend>clover</exec_depend>
+  <exec_depend>mavros_msgs</exec_depend>
+  <exec_depend>powerline_gazebo</exec_depend>
+  <exec_depend>clover_description</exec_depend>
+  <exec_depend>aruco_pose</exec_depend>
+
+  <export/>
+</package>

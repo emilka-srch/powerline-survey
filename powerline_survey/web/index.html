@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Мониторинг ЛЭП — облёт опор</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="titles">
+    <h1>Мониторинг ЛЭП</h1>
+    <p class="subtitle">автономный облёт опор · распознавание изоляторов · карта ArUco</p>
+  </div>
+  <div class="status">
+    <span id="state-chip" class="chip">нет данных</span>
+    <span id="source-chip" class="chip ghost">позиция: —</span>
+  </div>
+</header>
+
+<main>
+  <section class="panel map-panel">
+    <div class="panel-head">
+      <h2>Карта участка</h2>
+      <span id="map-info" class="muted">—</span>
+    </div>
+    <canvas id="map" width="620" height="620"></canvas>
+    <div class="legend">
+      <span><i class="dot ok"></i> исправен</span>
+      <span><i class="dot wear"></i> износ</span>
+      <span><i class="dot defect"></i> дефект</span>
+      <span><i class="dot drone"></i> дрон</span>
+      <span><i class="dot marker"></i> маркер ArUco</span>
+    </div>
+  </section>
+
+  <section class="panel side">
+    <div class="panel-head">
+      <h2>Управление</h2>
+      <span id="command-note" class="muted"></span>
+    </div>
+    <div class="controls">
+      <button id="btn-start" class="primary">Старт</button>
+      <button id="btn-pause">Пауза</button>
+      <button id="btn-resume">Продолжить</button>
+      <button id="btn-land">Посадка</button>
+      <button id="btn-kill" class="danger">KILL</button>
+    </div>
+
+    <div class="metrics">
+      <div class="metric"><span id="tower-count">0</span><small>опор найдено</small></div>
+      <div class="metric"><span id="ok-count">0</span><small>исправны</small></div>
+      <div class="metric"><span id="wear-count">0</span><small>износ</small></div>
+      <div class="metric"><span id="defect-count">0</span><small>дефекты</small></div>
+    </div>
+
+    <div class="drone-line">
+      <span>Дрон:</span>
+      <code id="drone-pos">x —, y —, z —</code>
+    </div>
+
+    <h2>Изоляторы</h2>
+    <div id="towers" class="towers">
+      <p class="muted">Опора ещё не обнаружена.</p>
+    </div>
+  </section>
+
+  <section class="panel log-panel">
+    <div class="panel-head"><h2>Журнал миссии</h2></div>
+    <pre id="log" class="log">ожидание данных…</pre>
+  </section>
+</main>
+
+<footer>
+  <span>НТО · Летающая робототехника · ROS Noetic + Gazebo</span>
+  <span id="stamp" class="muted"></span>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,996 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sdf version="1.6">
+  <model name="pylon">
+    <static>true</static>
+    <link name="link">
+      <visual name="visual_0001">
+        <pose>-0.2 -0.2 0.75 -0.132552 0.131402 -0.008734</pose>
+        <cast_shadows>true</cast_shadows>
+        <geometry>
+          <box><size>0.045 0.045 1.526434</size></box>
+        </geometry>
+        <material>
+          <ambient>0.3400 0.3400 0.3600</ambient>
+          <diffuse>0.5500 0.5500 0.5800</diffuse>
+          <specular>0.2000 0.2000 0.2000</specular>
+          <emissive>0.0000 0.0000 0.0000</emissive>
+        </material>
+      </visual>
+      <visual name="visual_0002">
+        <pose>-0.2 0.2 0.75 0.132552 0.131402 0.008734</pose>
+        <cast_shadows>true</cast_shadows>
+        <geometry>
+          <box><size>0.045 0.045 1.526434</size></box>
+        </geometry>
+        <material>
+          <ambient>0.3400 0.3400 0.3600</ambient>
+          <diffuse>0.5500 0.5500 0.5800</diffuse>
+          <specular>0.2000 0.2000 0.2000</specular>
+          <emissive>0.0000 0.0000 0.0000</emissive>
+        </material>
+      </visual>
+      <visual name="visual_0003">
+        <pose>0.2 -0.2 0.75 -0.132552 -0.131402 0.008734</pose>
+        <cast_shadows>true</cast_shadows>
+        <geometry>
+          <box><size>0.045 0.045 1.526434</size></box>
+        </geometry>
+        <material>
+          <ambient>0.3400 0.3400 0.3600</ambient>
+          <diffuse>0.5500 0.5500 0.5800</diffuse>
+          <specular>0.2000 0.2000 0.2000</specular>
+          <emissive>0.0000 0.0000 0.0000</emissive>
+        </material>
+      </visual>
+      <visual name="visual_0004">
+        <pose>0.2 0.2 0.75 0.132552 -0.131402 -0.008734</pose>
+        <cast_shadows>true</cast_shadows>
+        <geometry>
+          <box><size>0.045 0.045 1.526434</size></box>
+        </geometry>
+        <material>
+          <ambient>0.3400 0.3400 0.3600</ambient>
+          <diffuse>0.5500 0.5500 0.5800</diffuse>
+          <specular>0.2000 0.2000 0.2000</specular>
+          <emissive>0.0000 0.0000 0.0000</emissive>
+        </material>
+      </visual>
+      <visual name="visual_0005">
+        <pose>-0.3 -0.3 0.01 0 0 0</pose>
+        <cast_shadows>true</cast_shadows>
+        <geometry>
+          <box><size>0.14 0.14 0.02</size></box>
+        </geometry>
+        <material>
+          <ambient>0.1600 0.1600 0.1700</ambient>
+          <diffuse>0.2600 0.2600 0.2800</diffuse>
+          <specular>0.1500 0.1500 0.1500</specular>
+          <emissive>0.0000 0.0000 0.0000</emissive>
+        </material>
+      </visual>
+      <visual name="visual_0006">
+        <pose>-0.3 -0.3 0.035 0 0 0</pose>
+        <cast_shadows>true</cast_shadows>
+        <geometry>
+          <box><size>0.07 0.07 0.03</size></box>
+        </geometry>
+        <material>
+          <ambient>0.1600 0.1600 0.1700</ambient>
+          <diffuse>0.2600 0.2600 0.2800</diffuse>
+          <specular>0.1500 0.1500 0.1500</specular>
+          <emissive>0.0000 0.0000 0.0000</emissive>
+        </material>
+      </visual>
+      <visual name="visual_0007">
+        <pose>-0.3 0.3 0.01 0 0 0</pose>
+        <cast_shadows>true</cast_shadows>
+        <geometry>
+          <box><size>0.14 0.14 0.02</size></box>
+        </geometry>
+        <material>
+          <ambient>0.1600 0.1600 0.1700</ambient>
+          <diffuse>0.2600 0.2600 0.2800</diffuse>
+          <specular>0.1500 0.1500 0.1500</specular>
+          <emissive>0.0000 0.0000 0.0000</emissive>
+        </material>
+      </visual>
+      <visual name="visual_0008">
+        <pose>-0.3 0.3 0.035 0 0 0</pose>
+        <cast_shadows>true</cast_shadows>
+        <geometry>
+          <box><size>0.07 0.07 0.03</size></box>
+        </geometry>
+        <material>
+          <ambient>0.1600 0.1600 0.1700</ambient>
+          <diffuse>0.2600 0.2600 0.2800</diffuse>
+          <specular>0.1500 0.1500 0.1500</specular>
+          <emissive>0.0000 0.0000 0.0000</emissive>
+        </material>
+      </visual>
+      <visual name="visual_0009">
+        <pose>0.3 -0.3 0.01 0 0 0</pose>
+        <cast_shadows>true</cast_shadows>
+        <geometry>
+          <box><size>0.14 0.14 0.02</size></box>
+        </geometry>
+        <material>
+          <ambient>0.1600 0.1600 0.1700</ambient>
+          <diffuse>0.2600 0.2600 0.2800</diffuse>
+          <specular>0.1500 0.1500 0.1500</specular>
+          <emissive>0.0000 0.0000 0.0000</emissive>
+        </material>
+      </visual>
+      <visual name="visual_0010">
+        <pose>0.3 -0.3 0.035 0 0 0</pose>
+        <cast_shadows>true</cast_shadows>
+        <geometry>
+          <box><size>0.07 0.07 0.03</size></box>
+        </geometry>
+        <material>
+          <ambient>0.1600 0.1600 0.1700</ambient>
+          <diffuse>0.2600 0.2600 0.2800</diffuse>
+          <specular>0.1500 0.1500 0.1500</specular>
+          <emissive>0.0000 0.0000 0.0000</emissive>
+        </material>
+      </visual>
+      <visual name="visual_0011">
+        <pose>0.3 0.3 0.01 0 0 0</pose>
+        <cast_shadows>true</cast_shadows>
+        <geometry>
+          <box><size>0.14 0.14 0.02</size></box>
+        </geometry>
+        <material>
+          <ambient>0.1600 0.1600 0.1700</ambient>
+          <diffuse>0.2600 0.2600 0.2800</diffuse>
+          <specular>0.1500 0.1500 0.1500</specular>
+          <emissive>0.0000 0.0000 0.0000</emissive>
+        </material>
+      </visual>
+      <visual name="visual_0012">
+        <pose>0.3 0.3 0.035 0 0 0</pose>
+        <cast_shadows>true</cast_shadows>
+        <geometry>
+          <box><size>0.07 0.07 0.03</size></box>
+        </geometry>
+        <material>
+          <ambient>0.1600 0.1600 0.1700</ambient>
+          <diffuse>0.2600 0.2600 0.2800</diffuse>
+          <specular>0.1500 0.1500 0.1500</specular>
+          <emissive>0.0000 0.0000 0.0000</emissive>
+        </material>
+      </visual>
+      <visual name="visual_0013">
+        <pose>0 -0.25 0.375 0 1.570796 0</pose>
+        <cast_shadows>true</cast_shadows>
+        <geometry>
+          <box><size>0.03 0.03 0.5</size></box>
+        </geometry>
+        <material>
+          <ambient>0.3400 0.3400 0.3600</ambient>
+          <diffuse>0.5500 0.5500 0.5800</diffuse>
+          <specular>0.2000 0.2000 0.2000</specular>
+          <emissive>0.0000 0.0000 0.0000</emissive>
+        </material>
+      </visual>
+      <visual name="visual_0014">
+        <pose>0 0.25 0.375 0 1.570796 0</pose>
+        <cast_shadows>true</cast_shadows>
+        <geometry>
+          <box><size>0.03 0.03 0.5</size></box>
+        </geometry>
+        <material>
+          <ambient>0.3400 0.3400 0.3600</ambient>
+          <diffuse>0.5500 0.5500 0.5800</diffuse>
+          <specular>0.2000 0.2000 0.2000</specular>
+          <emissive>0.0000 0.0000 0.0000</emissive>
+        </material>
+      </visual>
+      <visual name="visual_0015">
+        <pose>-0.25 0 0.375 -1.570796 0 0</pose>
+        <cast_shadows>true</cast_shadows>
+        <geometry>
+          <box><size>0.03 0.03 0.5</size></box>
+        </geometry>
+        <material>
+          <ambient>0.3400 0.3400 0.3600</ambient>
+          <diffuse>0.5500 0.5500 0.5800</diffuse>
+          <specular>0.2000 0.2000 0.2000</specular>
+          <emissive>0.0000 0.0000 0.0000</emissive>
+        </material>
+      </visual>
+      <visual name="visual_0016">
+        <pose>0.25 0 0.375 -1.570796 0 0</pose>
+        <cast_shadows>true</cast_shadows>
+        <geometry>
+          <box><size>0.03 0.03 0.5</size></box>
+        </geometry>
+        <material>
+          <ambient>0.3400 0.3400 0.3600</ambient>
+          <diffuse>0.5500 0.5500 0.5800</diffuse>
+          <specular>0.2000 0.2000 0.2000</specular>
+          <emissive>0.0000 0.0000 0.0000</emissive>
+        </material>
+      </visual>
+      <visual name="visual_0017">
+        <pose>0 -0.2 0.75 0 1.570796 0</pose>
+        <cast_shadows>true</cast_shadows>
+        <geometry>
+          <box><size>0.03 0.03 0.4</size></box>
+        </geometry>
+        <material>
+          <ambient>0.3400 0.3400 0.3600</ambient>
+          <diffuse>0.5500 0.5500 0.5800</diffuse>
+          <specular>0.2000 0.2000 0.2000</specular>
+          <emissive>0.0000 0.0000 0.0000</emissive>
+        </material>
+      </visual>
+      <visual name="visual_0018">
+        <pose>0 0.2 0.75 0 1.570796 0</pose>
+        <cast_shadows>true</cast_shadows>
+        <geometry>
+          <box><size>0.03 0.03 0.4</size></box>
+        </geometry>
+        <material>
+          <ambient>0.3400 0.3400 0.3600</ambient>
+          <diffuse>0.5500 0.5500 0.5800</diffuse>
+          <specular>0.2000 0.2000 0.2000</specular>
+          <emissive>0.0000 0.0000 0.0000</emissive>
+        </material>
+      </visual>
+      <visual name="visual_0019">
+        <pose>-0.2 0 0.75 -1.570796 0 0</pose>
+        <cast_shadows>true</cast_shadows>
+        <geometry>
+          <box><size>0.03 0.03 0.4</size></box>
+        </geometry>
+        <material>
+          <ambient>0.3400 0.3400 0.3600</ambient>
+          <diffuse>0.5500 0.5500 0.5800</diffuse>
+          <specular>0.2000 0.2000 0.2000</specular>
+          <emissive>0.0000 0.0000 0.0000</emissive>
+        </material>
+      </visual>
+      <visual name="visual_0020">
+        <pose>0.2 0 0.75 -1.570796 0 0</pose>
+        <cast_shadows>true</cast_shadows>
+        <geometry>
+          <box><size>0.03 0.03 0.4</size></box>
+        </geometry>
+        <material>
+          <ambient>0.3400 0.3400 0.3600</ambient>
+          <diffuse>0.5500 0.5500 0.5800</diffuse>
+          <specular>0.2000 0.2000 0.2000</specular>
+          <emissive>0.0000 0.0000 0.0000</emissive>
+        </material>
+      </visual>
+      <visual name="visual_0021">
+        <pose>0 -0.15 1.125 0 1.570796 0</pose>
+        <cast_shadows>true</cast_shadows>
+        <geometry>
+          <box><size>0.03 0.03 0.3</size></box>
+        </geometry>
+        <material>
+          <ambient>0.3400 0.3400 0.3600</ambient>
+          <diffuse>0.5500 0.5500 0.5800</diffuse>
+          <specular>0.2000 0.2000 0.2000</specular>
+          <emissive>0.0000 0.0000 0.0000</emissive>
+        </material>
+      </visual>
+      <visual name="visual_0022">
+        <pose>0 0.15 1.125 0 1.570796 0</pose>
+        <cast_shadows>true</cast_shadows>
+        <geometry>
+          <box><size>0.03 0.03 0.3</size></box>
+        </geometry>
+        <material>
+          <ambient>0.3400 0.3400 0.3600</ambient>
+          <diffuse>0.5500 0.5500 0.5800</diffuse>
+          <specular>0.2000 0.2000 0.2000</specular>
+          <emissive>0.0000 0.0000 0.0000</emissive>
+        </material>
+      </visual>
+      <visual name="visual_0023">
+        <pose>-0.15 0 1.125 -1.570796 0 0</pose>
+        <cast_shadows>true</cast_shadows>
+        <geometry>
+          <box><size>0.03 0.03 0.3</size></box>
+        </geometry>
+        <material>
+          <ambient>0.3400 0.3400 0.3600</ambient>
+          <diffuse>0.5500 0.5500 0.5800</diffuse>
+          <specular>0.2000 0.2000 0.2000</specular>
+          <emissive>0.0000 0.0000 0.0000</emissive>
+        </material>
+      </visual>
+      <visual name="visual_0024">
+        <pose>0.15 0 1.125 -1.570796 0 0</pose>
+        <cast_shadows>true</cast_shadows>
+        <geometry>
+          <box><size>0.03 0.03 0.3</size></box>
+        </geometry>
+        <material>
+          <ambient>0.3400 0.3400 0.3600</ambient>
+          <diffuse>0.5500 0.5500 0.5800</diffuse>
+          <specular>0.2000 0.2000 0.2000</specular>
+          <emissive>0.0000 0.0000 0.0000</emissive>
+        </material>
+      </visual>
+      <visual name="visual_0025">
+        <pose>0 -0.1 1.5 0 1.570796 0</pose>
+        <cast_shadows>true</cast_shadows>
+        <geometry>
+          <box><size>0.03 0.03 0.2</size></box>
+        </geometry>
+        <material>
+          <ambient>0.3400 0.3400 0.3600</ambient>
+          <diffuse>0.5500 0.5500 0.5800</diffuse>
+          <specular>0.2000 0.2000 0.2000</specular>
+          <emissive>0.0000 0.0000 0.0000</emissive>
+        </material>
+      </visual>
+      <visual name="visual_0026">
+        <pose>0 0.1 1.5 0 1.570796 0</pose>
+        <cast_shadows>true</cast_shadows>
+        <geometry>
+          <box><size>0.03 0.03 0.2</size></box>
+        </geometry>
+        <material>
+          <ambient>0.3400 0.3400 0.3600</ambient>
+          <diffuse>0.5500 0.5500 0.5800</diffuse>
+          <specular>0.2000 0.2000 0.2000</specular>
+          <emissive>0.0000 0.0000 0.0000</emissive>
+        </material>
+      </visual>
+      <visual name="visual_0027">
+        <pose>-0.1 0 1.5 -1.570796 0 0</pose>
+        <cast_shadows>true</cast_shadows>
+        <geometry>
+          <box><size>0.03 0.03 0.2</size></box>
+        </geometry>
+        <material>
+          <ambient>0.3400 0.3400 0.3600</ambient>
+          <diffuse>0.5500 0.5500 0.5800</diffuse>
+          <specular>0.2000 0.2000 0.2000</specular>
+          <emissive>0.0000 0.0000 0.0000</emissive>
+        </material>
+      </visual>
+      <visual name="visual_0028">
+        <pose>0.1 0 1.5 -1.570796 0 0</pose>
+        <cast_shadows>true</cast_shadows>
+        <geometry>
+          <box><size>0.03 0.03 0.2</size></box>
+        </geometry>
+        <material>
+          <ambient>0.3400 0.3400 0.3600</ambient>
+          <diffuse>0.5500 0.5500 0.5800</diffuse>
+          <specular>0.2000 0.2000 0.2000</specular>
+          <emissive>0.0000 0.0000 0.0000</emissive>
+        </material>
+      </visual>
+      <visual name="visual_0029">
+        <pose>-0.025 -0.225 0.5625 -0.132552 0.871721 -0.061805</pose>
+        <cast_shadows>true</cast_shadows>
+        <geometry>
+          <box><size>0.022 0.022 0.587899</size></box>
+        </geometry>
+        <material>
+          <ambient>0.3400 0.3400 0.3600</ambient>
+          <diffuse>0.5500 0.5500 0.5800</diffuse>
+          <specular>0.2000 0.2000 0.2000</specular>
+          <emissive>0.0000 0.0000 0.0000</emissive>
+        </material>
+      </visual>
+      <visual name="visual_0030">
+        <pose>0.025 -0.225 0.5625 -0.132552 -0.871721 0.061805</pose>
+        <cast_shadows>true</cast_shadows>
+        <geometry>
+          <box><size>0.022 0.022 0.587899</size></box>
+        </geometry>
+        <material>
+          <ambient>0.3400 0.3400 0.3600</ambient>
+          <diffuse>0.5500 0.5500 0.5800</diffuse>
+          <specular>0.2000 0.2000 0.2000</specular>
+          <emissive>0.0000 0.0000 0.0000</emissive>
+        </material>
+      </visual>
+      <visual name="visual_0031">
+        <pose>-0.025 0.225 0.5625 0.132552 0.871721 0.061805</pose>
+        <cast_shadows>true</cast_shadows>
+        <geometry>
+          <box><size>0.022 0.022 0.587899</size></box>
+        </geometry>
+        <material>
+          <ambient>0.3400 0.3400 0.3600</ambient>
+          <diffuse>0.5500 0.5500 0.5800</diffuse>
+          <specular>0.2000 0.2000 0.2000</specular>
+          <emissive>0.0000 0.0000 0.0000</emissive>
+        </material>
+      </visual>
+      <visual name="visual_0032">
+        <pose>0.025 0.225 0.5625 0.132552 -0.871721 -0.061805</pose>
+        <cast_shadows>true</cast_shadows>
+        <geometry>
+          <box><size>0.022 0.022 0.587899</size></box>
+        </geometry>
+        <material>
+          <ambient>0.3400 0.3400 0.3600</ambient>
+          <diffuse>0.5500 0.5500 0.5800</diffuse>
+          <specular>0.2000 0.2000 0.2000</specular>
+          <emissive>0.0000 0.0000 0.0000</emissive>
+        </material>
+      </visual>
+      <visual name="visual_0033">
+        <pose>-0.225 -0.025 0.5625 -0.876058 0.085152 -0.039902</pose>
+        <cast_shadows>true</cast_shadows>
+        <geometry>
+          <box><size>0.022 0.022 0.587899</size></box>
+        </geometry>
+        <material>
+          <ambient>0.3400 0.3400 0.3600</ambient>
+          <diffuse>0.5500 0.5500 0.5800</diffuse>
+          <specular>0.2000 0.2000 0.2000</specular>
+          <emissive>0.0000 0.0000 0.0000</emissive>
+        </material>
+      </visual>
+      <visual name="visual_0034">
+        <pose>-0.225 0.025 0.5625 0.876058 0.085152 0.039902</pose>
+        <cast_shadows>true</cast_shadows>
+        <geometry>
+          <box><size>0.022 0.022 0.587899</size></box>
+        </geometry>
+        <material>
+          <ambient>0.3400 0.3400 0.3600</ambient>
+          <diffuse>0.5500 0.5500 0.5800</diffuse>
+          <specular>0.2000 0.2000 0.2000</specular>
+          <emissive>0.0000 0.0000 0.0000</emissive>
+        </material>
+      </visual>
+      <visual name="visual_0035">
+        <pose>0.225 -0.025 0.5625 -0.876058 -0.085152 0.039902</pose>
+        <cast_shadows>true</cast_shadows>
+        <geometry>
+          <box><size>0.022 0.022 0.587899</size></box>
+        </geometry>
+        <material>
+          <ambient>0.3400 0.3400 0.3600</ambient>
+          <diffuse>0.5500 0.5500 0.5800</diffuse>
+          <specular>0.2000 0.2000 0.2000</specular>
+          <emissive>0.0000 0.0000 0.0000</emissive>
+        </material>
+      </visual>
+      <visual name="visual_0036">
+        <pose>0.225 0.025 0.5625 0.876058 -0.085152 -0.039902</pose>
+        <cast_shadows>true</cast_shadows>
+        <geometry>
+          <box><size>0.022 0.022 0.587899</size></box>
+        </geometry>
+        <material>
+          <ambient>0.3400 0.3400 0.3600</ambient>
+          <diffuse>0.5500 0.5500 0.5800</diffuse>
+          <specular>0.2000 0.2000 0.2000</specular>
+          <emissive>0.0000 0.0000 0.0000</emissive>
+        </material>
+      </visual>
+      <visual name="visual_0037">
+        <pose>-0.025 -0.175 0.9375 -0.132552 0.746536 -0.051975</pose>
+        <cast_shadows>true</cast_shadows>
+        <geometry>
+          <box><size>0.022 0.022 0.515388</size></box>
+        </geometry>
+        <material>
+          <ambient>0.3400 0.3400 0.3600</ambient>
+          <diffuse>0.5500 0.5500 0.5800</diffuse>
+          <specular>0.2000 0.2000 0.2000</specular>
+          <emissive>0.0000 0.0000 0.0000</emissive>
+        </material>
+      </visual>
+      <visual name="visual_0038">
+        <pose>0.025 -0.175 0.9375 -0.132552 -0.746536 0.051975</pose>
+        <cast_shadows>true</cast_shadows>
+        <geometry>
+          <box><size>0.022 0.022 0.515388</size></box>
+        </geometry>
+        <material>
+          <ambient>0.3400 0.3400 0.3600</ambient>
+          <diffuse>0.5500 0.5500 0.5800</diffuse>
+          <specular>0.2000 0.2000 0.2000</specular>
+          <emissive>0.0000 0.0000 0.0000</emissive>
+        </material>
+      </visual>
+      <visual name="visual_0039">
+        <pose>-0.025 0.175 0.9375 0.132552 0.746536 0.051975</pose>
+        <cast_shadows>true</cast_shadows>
+        <geometry>
+          <box><size>0.022 0.022 0.515388</size></box>
+        </geometry>
+        <material>
+          <ambient>0.3400 0.3400 0.3600</ambient>
+          <diffuse>0.5500 0.5500 0.5800</diffuse>
+          <specular>0.2000 0.2000 0.2000</specular>
+          <emissive>0.0000 0.0000 0.0000</emissive>
+        </material>
+      </visual>
+      <visual name="visual_0040">
+        <pose>0.025 0.175 0.9375 0.132552 -0.746536 -0.051975</pose>
+        <cast_shadows>true</cast_shadows>
+        <geometry>
+          <box><size>0.022 0.022 0.515388</size></box>
+        </geometry>
+        <material>
+          <ambient>0.3400 0.3400 0.3600</ambient>
+          <diffuse>0.5500 0.5500 0.5800</diffuse>
+          <specular>0.2000 0.2000 0.2000</specular>
+          <emissive>0.0000 0.0000 0.0000</emissive>
+        </material>
+      </visual>
+      <visual name="visual_0041">
+        <pose>-0.175 -0.025 0.9375 -0.750929 0.097167 -0.038325</pose>
+        <cast_shadows>true</cast_shadows>
+        <geometry>
+          <box><size>0.022 0.022 0.515388</size></box>
+        </geometry>
+        <material>
+          <ambient>0.3400 0.3400 0.3600</ambient>
+          <diffuse>0.5500 0.5500 0.5800</diffuse>
+          <specular>0.2000 0.2000 0.2000</specular>
+          <emissive>0.0000 0.0000 0.0000</emissive>
+        </material>
+      </visual>
+      <visual name="visual_0042">
+        <pose>-0.175 0.025 0.9375 0.750929 0.097167 0.038325</pose>
+        <cast_shadows>true</cast_shadows>
+        <geometry>
+          <box><size>0.022 0.022 0.515388</size></box>
+        </geometry>
+        <material>
+          <ambient>0.3400 0.3400 0.3600</ambient>
+          <diffuse>0.5500 0.5500 0.5800</diffuse>
+          <specular>0.2000 0.2000 0.2000</specular>
+          <emissive>0.0000 0.0000 0.0000</emissive>
+        </material>
+      </visual>
+      <visual name="visual_0043">
+        <pose>0.175 -0.025 0.9375 -0.750929 -0.097167 0.038325</pose>
+        <cast_shadows>true</cast_shadows>
+        <geometry>
+          <box><size>0.022 0.022 0.515388</size></box>
+        </geometry>
+        <material>
+          <ambient>0.3400 0.3400 0.3600</ambient>
+          <diffuse>0.5500 0.5500 0.5800</diffuse>
+          <specular>0.2000 0.2000 0.2000</specular>
+          <emissive>0.0000 0.0000 0.0000</emissive>
+        </material>
+      </visual>
+      <visual name="visual_0044">
+        <pose>0.175 0.025 0.9375 0.750929 -0.097167 -0.038325</pose>
+        <cast_shadows>true</cast_shadows>
+        <geometry>
+          <box><size>0.022 0.022 0.515388</size></box>
+        </geometry>
+        <material>
+          <ambient>0.3400 0.3400 0.3600</ambient>
+          <diffuse>0.5500 0.5500 0.5800</diffuse>
+          <specular>0.2000 0.2000 0.2000</specular>
+          <emissive>0.0000 0.0000 0.0000</emissive>
+        </material>
+      </visual>
+      <visual name="visual_0045">
+        <pose>-0.025 -0.125 1.3125 -0.132552 0.583943 -0.039893</pose>
+        <cast_shadows>true</cast_shadows>
+        <geometry>
+          <box><size>0.022 0.022 0.453459</size></box>
+        </geometry>
+        <material>
+          <ambient>0.3400 0.3400 0.3600</ambient>
+          <diffuse>0.5500 0.5500 0.5800</diffuse>
+          <specular>0.2000 0.2000 0.2000</specular>
+          <emissive>0.0000 0.0000 0.0000</emissive>
+        </material>
+      </visual>
+      <visual name="visual_0046">
+        <pose>0.025 -0.125 1.3125 -0.132552 -0.583943 0.039893</pose>
+        <cast_shadows>true</cast_shadows>
+        <geometry>
+          <box><size>0.022 0.022 0.453459</size></box>
+        </geometry>
+        <material>
+          <ambient>0.3400 0.3400 0.3600</ambient>
+          <diffuse>0.5500 0.5500 0.5800</diffuse>
+          <specular>0.2000 0.2000 0.2000</specular>
+          <emissive>0.0000 0.0000 0.0000</emissive>
+        </material>
+      </visual>
+      <visual name="visual_0047">
+        <pose>-0.025 0.125 1.3125 0.132552 0.583943 0.039893</pose>
+        <cast_shadows>true</cast_shadows>
+        <geometry>
+          <box><size>0.022 0.022 0.453459</size></box>
+        </geometry>
+        <material>
+          <ambient>0.3400 0.3400 0.3600</ambient>
+          <diffuse>0.5500 0.5500 0.5800</diffuse>
+          <specular>0.2000 0.2000 0.2000</specular>
+          <emissive>0.0000 0.0000 0.0000</emissive>
+        </material>
+      </visual>
+      <visual name="visual_0048">
+        <pose>0.025 0.125 1.3125 0.132552 -0.583943 -0.039893</pose>
+        <cast_shadows>true</cast_shadows>
+        <geometry>
+          <box><size>0.022 0.022 0.453459</size></box>
+        </geometry>
+        <material>
+          <ambient>0.3400 0.3400 0.3600</ambient>
+          <diffuse>0.5500 0.5500 0.5800</diffuse>
+          <specular>0.2000 0.2000 0.2000</specular>
+          <emissive>0.0000 0.0000 0.0000</emissive>
+        </material>
+      </visual>
+      <visual name="visual_0049">
+        <pose>-0.125 -0.025 1.3125 -0.588003 0.110488 -0.033484</pose>
+        <cast_shadows>true</cast_shadows>
+        <geometry>
+          <box><size>0.022 0.022 0.453459</size></box>
+        </geometry>
+        <material>
+          <ambient>0.3400 0.3400 0.3600</ambient>
+          <diffuse>0.5500 0.5500 0.5800</diffuse>
+          <specular>0.2000 0.2000 0.2000</specular>
+          <emissive>0.0000 0.0000 0.0000</emissive>
+        </material>
+      </visual>
+      <visual name="visual_0050">
+        <pose>-0.125 0.025 1.3125 0.588003 0.110488 0.033484</pose>
+        <cast_shadows>true</cast_shadows>
+        <geometry>
+          <box><size>0.022 0.022 0.453459</size></box>
+        </geometry>
+        <material>
+          <ambient>0.3400 0.3400 0.3600</ambient>
+          <diffuse>0.5500 0.5500 0.5800</diffuse>
+          <specular>0.2000 0.2000 0.2000</specular>
+          <emissive>0.0000 0.0000 0.0000</emissive>
+        </material>
+      </visual>
+      <visual name="visual_0051">
+        <pose>0.125 -0.025 1.3125 -0.588003 -0.110488 0.033484</pose>
+        <cast_shadows>true</cast_shadows>
+        <geometry>
+          <box><size>0.022 0.022 0.453459</size></box>
+        </geometry>
+        <material>
+          <ambient>0.3400 0.3400 0.3600</ambient>
+          <diffuse>0.5500 0.5500 0.5800</diffuse>
+          <specular>0.2000 0.2000 0.2000</specular>
+          <emissive>0.0000 0.0000 0.0000</emissive>
+        </material>
+      </visual>
+      <visual name="visual_0052">
+        <pose>0.125 0.025 1.3125 0.588003 -0.110488 -0.033484</pose>
+        <cast_shadows>true</cast_shadows>
+        <geometry>
+          <box><size>0.022 0.022 0.453459</size></box>
+        </geometry>
+        <material>
+          <ambient>0.3400 0.3400 0.3600</ambient>
+          <diffuse>0.5500 0.5500 0.5800</diffuse>
+          <specular>0.2000 0.2000 0.2000</specular>
+          <emissive>0.0000 0.0000 0.0000</emissive>
+        </material>
+      </visual>
+      <visual name="visual_0053">
+        <pose>0 -0.37 1.2 1.570796 0 0</pose>
+        <cast_shadows>true</cast_shadows>
+        <geometry>
+          <box><size>0.055 0.045 0.46</size></box>
+        </geometry>
+        <material>
+          <ambient>0.3400 0.3400 0.3600</ambient>
+          <diffuse>0.5500 0.5500 0.5800</diffuse>
+          <specular>0.2000 0.2000 0.2000</specular>
+          <emissive>0.0000 0.0000 0.0000</emissive>
+        </material>
+      </visual>
+      <visual name="visual_0054">
+        <pose>0 -0.3 1.07 0.968509 0 0</pose>
+        <cast_shadows>true</cast_shadows>
+        <geometry>
+          <box><size>0.035 0.03 0.38833</size></box>
+        </geometry>
+        <material>
+          <ambient>0.3400 0.3400 0.3600</ambient>
+          <diffuse>0.5500 0.5500 0.5800</diffuse>
+          <specular>0.2000 0.2000 0.2000</specular>
+          <emissive>0.0000 0.0000 0.0000</emissive>
+        </material>
+      </visual>
+      <visual name="visual_0055">
+        <pose>0 -0.152 1.2 0 0 0</pose>
+        <cast_shadows>true</cast_shadows>
+        <geometry>
+          <box><size>0.11 0.018 0.13</size></box>
+        </geometry>
+        <material>
+          <ambient>0.1600 0.1600 0.1700</ambient>
+          <diffuse>0.2600 0.2600 0.2800</diffuse>
+          <specular>0.1500 0.1500 0.1500</specular>
+          <emissive>0.0000 0.0000 0.0000</emissive>
+        </material>
+      </visual>
+      <visual name="visual_0056">
+        <pose>0 -0.46 1.185 0 0 0</pose>
+        <cast_shadows>true</cast_shadows>
+        <geometry>
+          <box><size>0.075 0.075 0.02</size></box>
+        </geometry>
+        <material>
+          <ambient>0.1600 0.1600 0.1700</ambient>
+          <diffuse>0.2600 0.2600 0.2800</diffuse>
+          <specular>0.1500 0.1500 0.1500</specular>
+          <emissive>0.0000 0.0000 0.0000</emissive>
+        </material>
+      </visual>
+      <visual name="visual_0057">
+        <pose>0 -0.6 1.188 0 0 0</pose>
+        <cast_shadows>true</cast_shadows>
+        <geometry>
+          <box><size>0.07 0.07 0.02</size></box>
+        </geometry>
+        <material>
+          <ambient>0.1600 0.1600 0.1700</ambient>
+          <diffuse>0.2600 0.2600 0.2800</diffuse>
+          <specular>0.1500 0.1500 0.1500</specular>
+          <emissive>0.0000 0.0000 0.0000</emissive>
+        </material>
+      </visual>
+      <visual name="visual_0058">
+        <pose>0 0.37 1.2 -1.570796 0 0</pose>
+        <cast_shadows>true</cast_shadows>
+        <geometry>
+          <box><size>0.055 0.045 0.46</size></box>
+        </geometry>
+        <material>
+          <ambient>0.3400 0.3400 0.3600</ambient>
+          <diffuse>0.5500 0.5500 0.5800</diffuse>
+          <specular>0.2000 0.2000 0.2000</specular>
+          <emissive>0.0000 0.0000 0.0000</emissive>
+        </material>
+      </visual>
+      <visual name="visual_0059">
+        <pose>0 0.3 1.07 -0.968509 0 0</pose>
+        <cast_shadows>true</cast_shadows>
+        <geometry>
+          <box><size>0.035 0.03 0.38833</size></box>
+        </geometry>
+        <material>
+          <ambient>0.3400 0.3400 0.3600</ambient>
+          <diffuse>0.5500 0.5500 0.5800</diffuse>
+          <specular>0.2000 0.2000 0.2000</specular>
+          <emissive>0.0000 0.0000 0.0000</emissive>
+        </material>
+      </visual>
+      <visual name="visual_0060">
+        <pose>0 0.152 1.2 0 0 0</pose>
+        <cast_shadows>true</cast_shadows>
+        <geometry>
+          <box><size>0.11 0.018 0.13</size></box>
+        </geometry>
+        <material>
+          <ambient>0.1600 0.1600 0.1700</ambient>
+          <diffuse>0.2600 0.2600 0.2800</diffuse>
+          <specular>0.1500 0.1500 0.1500</specular>
+          <emissive>0.0000 0.0000 0.0000</emissive>
+        </material>
+      </visual>
+      <visual name="visual_0061">
+        <pose>0 0.46 1.185 0 0 0</pose>
+        <cast_shadows>true</cast_shadows>
+        <geometry>
+          <box><size>0.075 0.075 0.02</size></box>
+        </geometry>
+        <material>
+          <ambient>0.1600 0.1600 0.1700</ambient>
+          <diffuse>0.2600 0.2600 0.2800</diffuse>
+          <specular>0.1500 0.1500 0.1500</specular>
+          <emissive>0.0000 0.0000 0.0000</emissive>
+        </material>
+      </visual>
+      <visual name="visual_0062">
+        <pose>0 0.6 1.188 0 0 0</pose>
+        <cast_shadows>true</cast_shadows>
+        <geometry>
+          <box><size>0.07 0.07 0.02</size></box>
+        </geometry>
+        <material>
+          <ambient>0.1600 0.1600 0.1700</ambient>
+          <diffuse>0.2600 0.2600 0.2800</diffuse>
+          <specular>0.1500 0.1500 0.1500</specular>
+          <emissive>0.0000 0.0000 0.0000</emissive>
+        </material>
+      </visual>
+      <visual name="visual_0063">
+        <pose>0 -0.39 0.9 1.570796 0 0</pose>
+        <cast_shadows>true</cast_shadows>
+        <geometry>
+          <box><size>0.055 0.045 0.42</size></box>
+        </geometry>
+        <material>
+          <ambient>0.3400 0.3400 0.3600</ambient>
+          <diffuse>0.5500 0.5500 0.5800</diffuse>
+          <specular>0.2000 0.2000 0.2000</specular>
+          <emissive>0.0000 0.0000 0.0000</emissive>
+        </material>
+      </visual>
+      <visual name="visual_0064">
+        <pose>0 -0.32 0.77 0.904827 0 0</pose>
+        <cast_shadows>true</cast_shadows>
+        <geometry>
+          <box><size>0.035 0.03 0.35609</size></box>
+        </geometry>
+        <material>
+          <ambient>0.3400 0.3400 0.3600</ambient>
+          <diffuse>0.5500 0.5500 0.5800</diffuse>
+          <specular>0.2000 0.2000 0.2000</specular>
+          <emissive>0.0000 0.0000 0.0000</emissive>
+        </material>
+      </visual>
+      <visual name="visual_0065">
+        <pose>0 -0.192 0.9 0 0 0</pose>
+        <cast_shadows>true</cast_shadows>
+        <geometry>
+          <box><size>0.11 0.018 0.13</size></box>
+        </geometry>
+        <material>
+          <ambient>0.1600 0.1600 0.1700</ambient>
+          <diffuse>0.2600 0.2600 0.2800</diffuse>
+          <specular>0.1500 0.1500 0.1500</specular>
+          <emissive>0.0000 0.0000 0.0000</emissive>
+        </material>
+      </visual>
+      <visual name="visual_0066">
+        <pose>0 -0.46 0.885 0 0 0</pose>
+        <cast_shadows>true</cast_shadows>
+        <geometry>
+          <box><size>0.075 0.075 0.02</size></box>
+        </geometry>
+        <material>
+          <ambient>0.1600 0.1600 0.1700</ambient>
+          <diffuse>0.2600 0.2600 0.2800</diffuse>
+          <specular>0.1500 0.1500 0.1500</specular>
+          <emissive>0.0000 0.0000 0.0000</emissive>
+        </material>
+      </visual>
+      <visual name="visual_0067">
+        <pose>0 -0.6 0.888 0 0 0</pose>
+        <cast_shadows>true</cast_shadows>
+        <geometry>
+          <box><size>0.07 0.07 0.02</size></box>
+        </geometry>
+        <material>
+          <ambient>0.1600 0.1600 0.1700</ambient>
+          <diffuse>0.2600 0.2600 0.2800</diffuse>
+          <specular>0.1500 0.1500 0.1500</specular>
+          <emissive>0.0000 0.0000 0.0000</emissive>
+        </material>
+      </visual>
+      <visual name="visual_0068">
+        <pose>0 0.39 0.9 -1.570796 0 0</pose>
+        <cast_shadows>true</cast_shadows>
+        <geometry>
+          <box><size>0.055 0.045 0.42</size></box>
+        </geometry>
+        <material>
+          <ambient>0.3400 0.3400 0.3600</ambient>
+          <diffuse>0.5500 0.5500 0.5800</diffuse>
+          <specular>0.2000 0.2000 0.2000</specular>
+          <emissive>0.0000 0.0000 0.0000</emissive>
+        </material>
+      </visual>
+      <visual name="visual_0069">
+        <pose>0 0.32 0.77 -0.904827 0 0</pose>
+        <cast_shadows>true</cast_shadows>
+        <geometry>
+          <box><size>0.035 0.03 0.35609</size></box>
+        </geometry>
+        <material>
+          <ambient>0.3400 0.3400 0.3600</ambient>
+          <diffuse>0.5500 0.5500 0.5800</diffuse>
+          <specular>0.2000 0.2000 0.2000</specular>
+          <emissive>0.0000 0.0000 0.0000</emissive>
+        </material>
+      </visual>
+      <visual name="visual_0070">
+        <pose>0 0.192 0.9 0 0 0</pose>
+        <cast_shadows>true</cast_shadows>
+        <geometry>
+          <box><size>0.11 0.018 0.13</size></box>
+        </geometry>
+        <material>
+          <ambient>0.1600 0.1600 0.1700</ambient>
+          <diffuse>0.2600 0.2600 0.2800</diffuse>
+          <specular>0.1500 0.1500 0.1500</specular>
+          <emissive>0.0000 0.0000 0.0000</emissive>
+        </material>
+      </visual>
+      <visual name="visual_0071">
+        <pose>0 0.46 0.885 0 0 0</pose>
+        <cast_shadows>true</cast_shadows>
+        <geometry>
+          <box><size>0.075 0.075 0.02</size></box>
+        </geometry>
+        <material>
+          <ambient>0.1600 0.1600 0.1700</ambient>
+          <diffuse>0.2600 0.2600 0.2800</diffuse>
+          <specular>0.1500 0.1500 0.1500</specular>
+          <emissive>0.0000 0.0000 0.0000</emissive>
+        </material>
+      </visual>
+      <visual name="visual_0072">
+        <pose>0 0.6 0.888 0 0 0</pose>
+        <cast_shadows>true</cast_shadows>
+        <geometry>
+          <box><size>0.07 0.07 0.02</size></box>
+        </geometry>
+        <material>
+          <ambient>0.1600 0.1600 0.1700</ambient>
+          <diffuse>0.2600 0.2600 0.2800</diffuse>
+          <specular>0.1500 0.1500 0.1500</specular>
+          <emissive>0.0000 0.0000 0.0000</emissive>
+        </material>
+      </visual>
+      <visual name="visual_0073">
+        <pose>0.224 0 0.6 0 0 0</pose>
+        <cast_shadows>true</cast_shadows>
+        <geometry>
+          <box><size>0.004 0.2 0.2</size></box>
+        </geometry>
+        <material>
+          <ambient>0.0200 0.1000 0.5500</ambient>
+          <diffuse>0.0500 0.2200 0.9000</diffuse>
+          <specular>0.3500 0.3500 0.3500</specular>
+          <emissive>0.0000 0.0400 0.2200</emissive>
+        </material>
+      </visual>
+      <visual name="visual_0074">
+        <pose>0.22 0 0.6 0 0 0</pose>
+        <cast_shadows>true</cast_shadows>
+        <geometry>
+          <box><size>0.006 0.21 0.21</size></box>
+        </geometry>
+        <material>
+          <ambient>0.1600 0.1600 0.1700</ambient>
+          <diffuse>0.2600 0.2600 0.2800</diffuse>
+          <specular>0.1500 0.1500 0.1500</specular>
+          <emissive>0.0000 0.0000 0.0000</emissive>
+        </material>
+      </visual>
+      <visual name="visual_0075">
+        <pose>0.224 -0.065 0.6 0 0 0</pose>
+        <cast_shadows>true</cast_shadows>
+        <geometry>
+          <box><size>0.03 0.022 0.03</size></box>
+        </geometry>
+        <material>
+          <ambient>0.1600 0.1600 0.1700</ambient>
+          <diffuse>0.2600 0.2600 0.2800</diffuse>
+          <specular>0.1500 0.1500 0.1500</specular>
+          <emissive>0.0000 0.0000 0.0000</emissive>
+        </material>
+      </visual>
+      <visual name="visual_0076">
+        <pose>0.224 0.065 0.6 0 0 0</pose>
+        <cast_shadows>true</cast_shadows>
+        <geometry>
+          <box><size>0.03 0.022 0.03</size></box>
+        </geometry>
+        <material>
+          <ambient>0.1600 0.1600 0.1700</ambient>
+          <diffuse>0.2600 0.2600 0.2800</diffuse>
+          <specular>0.1500 0.1500 0.1500</specular>
+          <emissive>0.0000 0.0000 0.0000</emissive>
+        </material>
+      </visual>
+    </link>
+  </model>
+</sdf>

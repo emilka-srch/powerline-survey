@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sdf version="1.6">
+  <model name="insulator_red">
+    <static>true</static>
+    <link name="link">
+      <visual name="visual_0001">
+        <pose>0 0 -0.075 0 0 0</pose>
+        <cast_shadows>true</cast_shadows>
+        <geometry>
+          <cylinder><radius>0.018</radius><length>0.15</length></cylinder>
+        </geometry>
+        <material>
+          <ambient>0.4200 0.0200 0.0200</ambient>
+          <diffuse>0.7800 0.0600 0.0600</diffuse>
+          <specular>0.3500 0.1000 0.1000</specular>
+          <emissive>0.1000 0.0000 0.0000</emissive>
+        </material>
+      </visual>
+      <visual name="visual_0002">
+        <pose>0 0 -0.01 0 0 0</pose>
+        <cast_shadows>true</cast_shadows>
+        <geometry>
+          <cylinder><radius>0.02</radius><length>0.02</length></cylinder>
+        </geometry>
+        <material>
+          <ambient>0.4500 0.4500 0.4700</ambient>
+          <diffuse>0.6200 0.6200 0.6400</diffuse>
+          <specular>0.3000 0.3000 0.3000</specular>
+          <emissive>0.0000 0.0000 0.0000</emissive>
+        </material>
+      </visual>
+      <visual name="visual_0003">
+        <pose>0 0 -0.035 0 0 0</pose>
+        <cast_shadows>true</cast_shadows>
+        <geometry>
+          <cylinder><radius>0.05</radius><length>0.02</length></cylinder>
+        </geometry>
+        <material>
+          <ambient>0.4200 0.0200 0.0200</ambient>
+          <diffuse>0.7800 0.0600 0.0600</diffuse>
+          <specular>0.3500 0.1000 0.1000</specular>
+          <emissive>0.1000 0.0000 0.0000</emissive>
+        </material>
+      </visual>
+      <visual name="visual_0004">
+        <pose>0 0 -0.021 0 0 0</pose>
+        <cast_shadows>true</cast_shadows>
+        <geometry>
+          <cylinder><radius>0.03</radius><length>0.008</length></cylinder>
+        </geometry>
+        <material>
+          <ambient>0.4200 0.0200 0.0200</ambient>
+          <diffuse>0.7800 0.0600 0.0600</diffuse>
+          <specular>0.3500 0.1000 0.1000</specular>
+          <emissive>0.1000 0.0000 0.0000</emissive>
+        </material>
+      </visual>
+      <visual name="visual_0005">
+        <pose>0 0 -0.09 0 0 0</pose>
+        <cast_shadows>true</cast_shadows>
+        <geometry>
+          <cylinder><radius>0.05</radius><length>0.02</length></cylinder>
+        </geometry>
+        <material>
+          <ambient>0.4200 0.0200 0.0200</ambient>
+          <diffuse>0.7800 0.0600 0.0600</diffuse>
+          <specular>0.3500 0.1000 0.1000</specular>
+          <emissive>0.1000 0.0000 0.0000</emissive>
+        </material>
+      </visual>
+      <visual name="visual_0006">
+        <pose>0 0 -0.076 0 0 0</pose>
+        <cast_shadows>true</cast_shadows>
+        <geometry>
+          <cylinder><radius>0.03</radius><length>0.008</length></cylinder>
+        </geometry>
+        <material>
+          <ambient>0.4200 0.0200 0.0200</ambient>
+          <diffuse>0.7800 0.0600 0.0600</diffuse>
+          <specular>0.3500 0.1000 0.1000</specular>
+          <emissive>0.1000 0.0000 0.0000</emissive>
+        </material>
+      </visual>
+      <visual name="visual_0007">
+        <pose>0 0 -0.14 0 0 0</pose>
+        <cast_shadows>true</cast_shadows>
+        <geometry>
+          <cylinder><radius>0.05</radius><length>0.02</length></cylinder>
+        </geometry>
+        <material>
+          <ambient>0.4200 0.0200 0.0200</ambient>
+          <diffuse>0.7800 0.0600 0.0600</diffuse>
+          <specular>0.3500 0.1000 0.1000</specular>
+          <emissive>0.1000 0.0000 0.0000</emissive>
+        </material>
+      </visual>
+      <visual name="visual_0008">
+        <pose>0 0 -0.126 0 0 0</pose>
+        <cast_shadows>true</cast_shadows>
+        <geometry>
+          <cylinder><radius>0.03</radius><length>0.008</length></cylinder>
+        </geometry>
+        <material>
+          <ambient>0.4200 0.0200 0.0200</ambient>
+          <diffuse>0.7800 0.0600 0.0600</diffuse>
+          <specular>0.3500 0.1000 0.1000</specular>
+          <emissive>0.1000 0.0000 0.0000</emissive>
+        </material>
+      </visual>
+      <visual name="visual_0009">
+        <pose>0 0 -0.143 0 0 0</pose>
+        <cast_shadows>true</cast_shadows>
+        <geometry>
+          <cylinder><radius>0.01</radius><length>0.014</length></cylinder>
+        </geometry>
+        <material>
+          <ambient>0.4500 0.4500 0.4700</ambient>
+          <diffuse>0.6200 0.6200 0.6400</diffuse>
+          <specular>0.3000 0.3000 0.3000</specular>
+          <emissive>0.0000 0.0000 0.0000</emissive>
+        </material>
+      </visual>
+    </link>
+  </model>
+</sdf>
