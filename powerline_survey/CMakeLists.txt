@@ -9,9 +9,9 @@ catkin_install_python(PROGRAMS
   scripts/survey_node.py
   scripts/vpe_bridge.py
   scripts/ekf_setup.py
-  scripts/range_filter.py
   scripts/web_server.py
   scripts/vision.py
+  scripts/ins_display.py
   DESTINATION ${CATKIN_PACKAGE_BIN_DESTINATION})
 
 install(DIRECTORY launch urdf web
